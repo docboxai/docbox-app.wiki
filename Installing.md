@@ -46,6 +46,25 @@ settings and read history are kept.
 
 ## Uninstalling
 
-Uninstall DocBox the usual way for your system. Your models and history stay in DocBox's
-data folder (see [[Troubleshooting and FAQ|Troubleshooting-and-FAQ#where-is-my-data]]), so
-a reinstall picks them up; delete that folder to remove everything.
+Whether your models, engines, read history and settings go too is up to you. Keep them
+and a reinstall picks them up where you left off.
+
+- **Windows:** Settings › Apps › Installed apps › DocBox › Uninstall. The uninstaller
+  asks whether to **also delete downloaded models, engines, history and settings**
+  (on 0.1.1 the box says "Delete the application data"). Leave it unticked to keep them,
+  or tick it to delete them. A silent uninstall (`/S`) always keeps them. If you
+  installed the `.msi`, delete the data folder yourself.
+- **macOS:** move DocBox from Applications to the Bin. Your data stays; to remove it
+  too, delete the data folder.
+- **Linux:** remove the DocBox package with your package manager, or delete the
+  AppImage. Your data stays; to remove it too, delete the data folder.
+
+The data folder for each system is listed in
+[[Troubleshooting and FAQ|Troubleshooting-and-FAQ#where-is-my-data]]. If you also used
+the `docbox` command without the app, it may have its own folder: `%LOCALAPPDATA%\docbox\DocBox`
+on Windows, `~/Library/Application Support/DocBox` on macOS, `~/.local/share/DocBox`
+on Linux.
+
+Uninstalling never deletes the results you saved (`Documents/DocBox` unless you chose
+another folder), or Tesseract and Ollama, which are separate programs with their own
+uninstallers.
