@@ -6,7 +6,7 @@ start there.
 
 | Engine | Best for | Download size | Needs |
 |---|---|---|---|
-| **PaddleOCR** | Everyday scans, receipts, screenshots. Start here. | 20–170 MB per model, plus the engine once | nothing |
+| **PaddleOCR** | Everyday scans, receipts, screenshots. Start here. | 12–135 MB per model, plus the engine once | nothing |
 | **PaddleOCR-VL** | Whole pages with tables and headings, kept in reading order | about 2 GB; a powerful computer | nothing |
 | **Tesseract** | Clean printed pages, in many languages | about 4 MB per language | the free Tesseract program |
 | **EasyOCR** | Unusual or decorative fonts | about 100 MB, plus a larger engine once | nothing |
